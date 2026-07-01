@@ -49,20 +49,20 @@ public class Main {
             System.out.println(cat.name + " сыт? " + cat.isFull());
         }
 //Задание 2
-//        System.out.println("Расчет характеристик геометрических фигур:");
-//
-//        Shape circle = new Circle(5.0, "Желтый", "Черный");
-//        Shape rectangle = new Rectangle(4.0, 6.0, "Зеленый", "Синий");
-//        Shape triangle = new Triangle(3.0, 4.0, 5.0, "Красный", "Белый");
-//
-//        System.out.print("Круг: ");
-//        circle.printInfo();
-//
-//        System.out.print("Прямоугольник: ");
-//        rectangle.printInfo();
-//
-//        System.out.print("Треугольник: ");
-//        triangle.printInfo();
+       System.out.println("Расчет характеристик геометрических фигур:");
+
+       Shape circle = new Circle(5.0, "Желтый", "Черный");
+       Shape rectangle = new Rectangle(4.0, 6.0, "Зеленый", "Синий");
+       Shape triangle = new Triangle(3.0, 4.0, 5.0, "Красный", "Белый");
+
+       System.out.print("Круг: ");
+        circle.printInfo();
+
+        System.out.print("Прямоугольник: ");
+       rectangle.printInfo();
+
+       System.out.print("Треугольник: ");
+        triangle.printInfo();
 
     }
 }
